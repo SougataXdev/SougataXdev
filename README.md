@@ -1,8 +1,3 @@
-<div align="center">
-  <img src="image_22.png" width="100%" alt="SougataXdev Retro Banner" />
-</div>
-
-<br/>
 
 <img alt="Retro Hand Wave" src="./assets/Hand%20Wave.gif" width="40" align="left"/>
 <h1><samp>HEY THERE! I'M SOUGATA MANDAL</samp> <span style="animation: blink 1s infinite;">_</span></h1>
