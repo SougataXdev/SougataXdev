@@ -19,20 +19,17 @@
 
 ### 🛠 Tech Stack
 
-**Languages**  
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)
+**Languages** ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)
 ![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=java)
 ![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)
 
-**Frontend**  
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
+**Frontend** ![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
 ![Next.js](https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=next.js)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind-05122A?style=flat&logo=tailwind-css)
 ![Framer Motion](https://img.shields.io/badge/-Framer%20Motion-05122A?style=flat)
 
-**Backend & Databases**  
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)
+**Backend & Databases** ![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)
 ![Express](https://img.shields.io/badge/-Express-05122A?style=flat)
 ![Socket.IO](https://img.shields.io/badge/-Socket.IO-05122A?style=flat&logo=socket.io)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)
@@ -40,9 +37,19 @@
 ![Redis](https://img.shields.io/badge/-Redis-05122A?style=flat&logo=redis)
 ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-05122A?style=flat&logo=rabbitmq)
 
-**Auth, APIs & DevOps**  
-JWT • OAuth 2.0 • Clerk • REST APIs • Docker • AWS (EC2, S3) • Nginx  
-Git • GitHub Actions • Vercel • Railway • Prisma • BullMQ
+**Auth, APIs & DevOps** ![JWT](https://img.shields.io/badge/-JWT-05122A?style=flat&logo=jsonwebtokens&logoColor=white)
+![OAuth 2.0](https://img.shields.io/badge/-OAuth_2.0-05122A?style=flat)
+![Clerk](https://img.shields.io/badge/-Clerk-05122A?style=flat&logo=clerk&logoColor=white)
+![REST APIs](https://img.shields.io/badge/-REST_APIs-05122A?style=flat)
+![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazon-aws&logoColor=white)
+![Nginx](https://img.shields.io/badge/-Nginx-05122A?style=flat&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-05122A?style=flat&logo=github-actions&logoColor=white)
+![Vercel](https://img.shields.io/badge/-Vercel-05122A?style=flat&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/-Railway-05122A?style=flat&logo=railway&logoColor=white)
+![Prisma](https://img.shields.io/badge/-Prisma-05122A?style=flat&logo=prisma&logoColor=white)
+![BullMQ](https://img.shields.io/badge/-BullMQ-05122A?style=flat)
 
 ---
 
@@ -57,8 +64,7 @@ Git • GitHub Actions • Vercel • Railway • Prisma • BullMQ
 
 ### 🧠 Experience
 
-**Software Engineer Intern**  
-**Freessentia Ventures Pvt. Ltd.** (Oct 2025 – Present)  
+**Software Engineer Intern** **Freessentia Ventures Pvt. Ltd.** (Oct 2025 – Present)  
 - Built a **QR-based data tracking system** improving campaign analytics.  
 - Developed and maintained **high-performance Next.js applications**.  
 - Designed scalable full-stack infrastructure with strong security practices.
@@ -67,14 +73,11 @@ Git • GitHub Actions • Vercel • Railway • Prisma • BullMQ
 
 ### 🚀 Projects
 
-- **AI-Powered Resume Reviewer**  
-  NLP-based resume screening with secure authentication and role management.
+- **AI-Powered Resume Reviewer** NLP-based resume screening with secure authentication and role management.
 
-- **Job Portal Platform (MERN + Next.js)**  
-  Secure job listings, application tracking, and dynamic matching.
+- **Job Portal Platform (MERN + Next.js)** Secure job listings, application tracking, and dynamic matching.
 
-- **AutoNova (SaaS)**  
-  AI-powered social media automation platform for DMs and comments.
+- **AutoNova (SaaS)** AI-powered social media automation platform for DMs and comments.
 
 ---
 
@@ -94,5 +97,4 @@ Git • GitHub Actions • Vercel • Railway • Prisma • BullMQ
 
 ---
 
-⭐ **Tagline:**  
-> Building backend systems that scale, stay secure, and handle real-time complexity with ease.
+⭐ **Tagline:** > Building backend systems that scale, stay secure, and handle real-time complexity with ease.
