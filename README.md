@@ -5,28 +5,37 @@
 
 ### 👨🏻‍💻 About Me
 
-💡 I’m a **Full-Stack Developer** focused on building **scalable, secure, and real-time web applications**.  
-🎓 Currently pursuing **B.Tech in CSE (AIML)** at **Brainware University** (CGPA: 8.54).  
-🌱 Deeply interested in **Backend Engineering, System Design, Cloud Architecture, and AI-driven products**.  
-⚙️ I enjoy optimizing backend systems, designing clean APIs, and working with real-time communication pipelines.  
-🚀 Always exploring new technologies to turn ideas into impactful products.
-
-📄 **Résumé:** [View My Resume](#) <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
+<table>
+  <tr>
+    <td valign="center">
+      💡 I’m a **Full-Stack Developer** focused on building **scalable, secure, and real-time web applications**.<br/>
+      🎓 Currently pursuing **B.Tech in CSE (AIML)** at **Brainware University** (CGPA: 8.54).<br/>
+      🌱 Deeply interested in **Backend Engineering, System Design, Cloud Architecture, and AI-driven products**.<br/>
+      ⚙️ I enjoy optimizing backend systems, designing clean APIs, and working with real-time communication pipelines.<br/>
+      🚀 Always exploring new technologies to turn ideas into impactful products.<br/>
+      <br/>
+      📄 **Résumé:** <a href="#">View My Resume</a> </td>
+    <td valign="center">
+      <img alt="Night Coding" width="400px" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 🛠 Tech Stack
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)
+**Languages** ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)
 ![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=java)
 ![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
+
+**Frontend** ![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
 ![Next.js](https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=next.js)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind-05122A?style=flat&logo=tailwind-css)
 ![Framer Motion](https://img.shields.io/badge/-Framer%20Motion-05122A?style=flat)
-<br/>
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)
+
+**Backend & Databases** ![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)
 ![Express](https://img.shields.io/badge/-Express-05122A?style=flat)
 ![Socket.IO](https://img.shields.io/badge/-Socket.IO-05122A?style=flat&logo=socket.io)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)
@@ -34,8 +43,8 @@
 ![Redis](https://img.shields.io/badge/-Redis-05122A?style=flat&logo=redis)
 ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-05122A?style=flat&logo=rabbitmq)
 ![Apache Kafka](https://img.shields.io/badge/-Apache_Kafka-05122A?style=flat&logo=apachekafka&logoColor=white)
-<br/>
-![JWT](https://img.shields.io/badge/-JWT-05122A?style=flat&logo=jsonwebtokens&logoColor=white)
+
+**Auth, APIs & DevOps** ![JWT](https://img.shields.io/badge/-JWT-05122A?style=flat&logo=jsonwebtokens&logoColor=white)
 ![OAuth 2.0](https://img.shields.io/badge/-OAuth_2.0-05122A?style=flat)
 ![Clerk](https://img.shields.io/badge/-Clerk-05122A?style=flat&logo=clerk&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/-REST_APIs-05122A?style=flat)
