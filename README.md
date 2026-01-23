@@ -1,41 +1,52 @@
-<img src="https://github.com/SougataXdev/SougataXdev/blob/main/assets/final.png" />
-
-<img alt="Hand Wave" src="./assets/Hand%20Wave.gif" width="40" align="left"/>
-<h2>Hey there! I'm Sougata Mandal</h2>
-
-### 👨🏻‍💻 About Me
-
 <table>
   <tr>
-    <td valign="center">
-      💡 I’m a **Full-Stack Developer** focused on building **scalable, secure, and real-time web applications**.<br/>
-      🎓 Currently pursuing **B.Tech in CSE (AIML)** at **Brainware University** (CGPA: 8.54).<br/>
-      🌱 Deeply interested in **Backend Engineering, System Design, Cloud Architecture, and AI-driven products**.<br/>
-      ⚙️ I enjoy optimizing backend systems, designing clean APIs, and working with real-time communication pipelines.<br/>
-      🚀 Always exploring new technologies to turn ideas into impactful products.<br/>
+    <td valign="middle" width="60%">
+      <h3><code>>_ INITIATING_SYSTEM_BOOT...</code></h3>
+      <h1>👾 HELLO WORLD. I'M <samp>SOUGATA MANDAL</samp></h1>
       <br/>
-      📄 **Résumé:** <a href="#">View My Resume</a> </td>
-    <td valign="center">
-      <img alt="Night Coding" width="400px" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" />
+      <p>
+       💾 I’m a <code>Full-Stack Developer</code> focused on building <code>scalable, secure, and real-time web applications</code>.<br/>
+       🎓 Currently pursuing <b>B.Tech in CSE (AIML)</b> at <b>Brainware University</b> (CGPA: 8.54).<br/>
+       🕹️ Deeply interested in <code>Backend Engineering, System Design, Cloud Architecture, and AI-driven products</code>.<br/>
+       ⚙️ I enjoy optimizing backend systems, designing clean APIs, and working with real-time communication pipelines.<br/>
+       🚀 Always exploring new technologies to turn ideas into impactful products.<br/>
+      </p>
+      <br/>
+       >_ 📄 <b><samp>RESUME_STATUS:</samp></b> [<samp>VIEW.PDF</samp>](#) </td>
+    <td valign="middle" width="40%">
+      <a href="https://github.com/SougataXdev">
+        <img src="image_8.png" alt="Sougata Mandal Banner" width="100%" align="right"/>
+      </a>
     </td>
   </tr>
 </table>
 
+<br/>
+
 ---
 
-### 🛠 Tech Stack
+### 🛠️ `[ == TECH_STACK_MAINFRAME == ]`
 
-**Languages** ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)
+<br/>
+
+`[LANGUAGES]`<br/>
+![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)
 ![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=java)
 ![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)
 
-**Frontend** ![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
+<br/>
+
+`[FRONTEND_INTERFACE]`<br/>
+![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
 ![Next.js](https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=next.js)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind-05122A?style=flat&logo=tailwind-css)
 ![Framer Motion](https://img.shields.io/badge/-Framer%20Motion-05122A?style=flat)
 
-**Backend & Databases** ![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)
+<br/>
+
+`[BACKEND_CORE & DATABASES]`<br/>
+![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)
 ![Express](https://img.shields.io/badge/-Express-05122A?style=flat)
 ![Socket.IO](https://img.shields.io/badge/-Socket.IO-05122A?style=flat&logo=socket.io)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)
@@ -44,7 +55,10 @@
 ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-05122A?style=flat&logo=rabbitmq)
 ![Apache Kafka](https://img.shields.io/badge/-Apache_Kafka-05122A?style=flat&logo=apachekafka&logoColor=white)
 
-**Auth, APIs & DevOps** ![JWT](https://img.shields.io/badge/-JWT-05122A?style=flat&logo=jsonwebtokens&logoColor=white)
+<br/>
+
+`[AUTH, APIs & DEVOPS_OPS]`<br/>
+![JWT](https://img.shields.io/badge/-JWT-05122A?style=flat&logo=jsonwebtokens&logoColor=white)
 ![OAuth 2.0](https://img.shields.io/badge/-OAuth_2.0-05122A?style=flat)
 ![Clerk](https://img.shields.io/badge/-Clerk-05122A?style=flat&logo=clerk&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/-REST_APIs-05122A?style=flat)
@@ -60,7 +74,7 @@
 
 ---
 
-### ⚙️ GitHub Analytics
+### ⚙️ `[ GITHUB_ANALYTICS ]`
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SougataXdev&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
@@ -69,26 +83,29 @@
 
 ---
 
-### 🧠 Experience
+### 🧠 `[ EXPERIENCE_LOG ]`
 
-**Software Engineer Intern** **Freessentia Ventures Pvt. Ltd.** (Oct 2025 – Present)  
-- Built a **QR-based data tracking system** improving campaign analytics.  
-- Developed and maintained **high-performance Next.js applications**.  
-- Designed scalable full-stack infrastructure with strong security practices.
-
----
-
-### 🚀 Projects
-
-- **AI-Powered Resume Reviewer** NLP-based resume screening with secure authentication and role management.
-
-- **Job Portal Platform (MERN + Next.js)** Secure job listings, application tracking, and dynamic matching.
-
-- **AutoNova (SaaS)** AI-powered social media automation platform for DMs and comments.
+`>_ SOFTWARE ENGINEER INTERN` @ **Freessentia Ventures Pvt. Ltd.** (Oct 2025 – Present)
+* Built a **QR-based data tracking system** improving campaign analytics.
+* Developed and maintained **high-performance Next.js applications**.
+* Designed scalable full-stack infrastructure with strong security practices.
 
 ---
 
-### 🤝 Connect With Me
+### 🚀 `[ PROJECT_DEPLOYMENTS ]`
+
+* `>_` **AI-Powered Resume Reviewer**
+    * NLP-based resume screening with secure authentication and role management.
+
+* `>_` **Job Portal Platform (MERN + Next.js)**
+    * Secure job listings, application tracking, and dynamic matching.
+
+* `>_` **AutoNova (SaaS)**
+    * AI-powered social media automation platform for DMs and comments.
+
+---
+
+### 🤝 `[ ESTABLISH_CONNECTION ]`
 
 <p align="center">
 <a href="https://github.com/SougataXdev">
@@ -104,4 +121,4 @@
 
 ---
 
-⭐ **Tagline:** > Building backend systems that scale, stay secure, and handle real-time complexity with ease.
+> `<SYSTEM_MESSAGE>`: Building backend systems that scale, stay secure, and handle real-time complexity with ease. `</END_MESSAGE>`
