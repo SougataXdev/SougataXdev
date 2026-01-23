@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Aditya%20Vikram%20Singh%20Banner.jpg" />
+<img src="https://github.com/SougataXdev/SougataXdev/blob/main/assets/final.png" />
 
 <img alt="Hand Wave" src="./assets/Hand%20Wave.gif" width="40" align="left"/>
 <h2>Hey there! I'm Sougata Mandal</h2>
