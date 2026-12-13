@@ -5,7 +5,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111E29?style=for-the-badge&logo=firefoxbrowser&logoColor=4DFFD2)](https://sougataworks.in/) [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-111E29?style=for-the-badge&logo=adobeacrobatreader&logoColor=FFD58C)](https://sougataworks.in/resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-111E29?style=for-the-badge&logo=linkedin&logoColor=87EAF3)](https://www.linkedin.com/in/sougata-mandal/) [![Repositories](https://img.shields.io/badge/Repositories-111E29?style=for-the-badge&logo=github&logoColor=F1FFF9)](https://github.com/SougataXdev?tab=repositories)
 
-`sougata@github:~$` **[whoami](#about_melog)** · **[ls projects/](#project_deployments)** · **[cat stack](#tech_stackmainframe)** · **[git stats](#github_analytics)** · **[tail notes.log](#field_noteslog)**
+`sougata@github:~$` **[whoami](#-about_melog-)** · **[ls projects/](#-project_deployments-)** · **[cat stack](#-tech_stackmainframe-)** · **[git stats](#-github_analytics-)** · **[tail notes.log](#field_noteslog)**
 
 ## `[ ABOUT_ME.LOG ]`
 
