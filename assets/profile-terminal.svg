@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-labelledby="t d">
+<title id="t">Sougata Mandal — SougataXdev terminal</title><desc id="d">A mint and cyan retro terminal with an orbital circuit monogram and prompt.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#081018"/><stop offset="1" stop-color="#0E2027"/></linearGradient>
+<linearGradient id="rim"><stop stop-color="#41F7BB"/><stop offset=".55" stop-color="#35BBD4"/><stop offset="1" stop-color="#2B475C"/></linearGradient>
+<radialGradient id="h"><stop stop-color="#29ECAE" stop-opacity=".27"/><stop offset="1" stop-color="#29ECAE" stop-opacity="0"/></radialGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 .5h4" stroke="#8CE3DD" stroke-opacity=".09"/></pattern>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0h16" fill="none" stroke="#7CE9E5" stroke-opacity=".12"/></pattern>
+<clipPath id="c"><rect x="1" y="1" width="878" height="328" rx="17"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="880" height="330" fill="url(#bg)"/>
+<ellipse cx="718" cy="169" rx="239" ry="169" fill="url(#h)"/>
+<path d="M579 40h301v254H510z" fill="url(#grid)"/>
+<rect width="880" height="330" fill="url(#scan)" opacity=".42"/>
+<path d="M0 52h880M32 281h816" stroke="#2A454A"/>
+<rect width="880" height="51" fill="#12242D" opacity=".85"/>
+<g font-family="ui-monospace, DejaVu Sans Mono, monospace">
+<g fill="#FF8BA9"><circle cx="34" cy="26" r="5"/></g><circle cx="53" cy="26" r="5" fill="#FFD58C"/><circle cx="72" cy="26" r="5" fill="#4DFFD2"/>
+<text x="440" y="32" text-anchor="middle" fill="#A5C4CD" font-size="17" letter-spacing="1.2">sougata@github: ~</text>
+<text x="846" y="31" text-anchor="end" fill="#87EAF3" font-size="13" letter-spacing="1.5">TTY 01</text>
+<text x="42" y="106" fill="#4DFFD2" font-size="21" letter-spacing="1">$ whoami</text>
+<text x="39" y="163" fill="#F1FFF9" font-family="system-ui, DejaVu Sans, sans-serif" font-size="56" font-weight="750" letter-spacing="-1.7">Sougata Mandal</text>
+<text x="42" y="207" fill="#87EAF3" font-size="24">full-stack / backend / AI</text>
+<text x="42" y="252" fill="#A5C4CD" font-size="17">sougata@github:~$<tspan dx="10" fill="#4DFFD2">explore</tspan></text>
+<rect x="310" y="236" width="11" height="20" rx="1" fill="#4DFFD2"><animate attributeName="opacity" values="1;1;0.18;0.18;1" keyTimes="0;.49;.5;.99;1" dur="1.25s" repeatCount="3"/></rect>
+<text x="42" y="310" fill="#8FABBB" font-size="15" letter-spacing="1.1">KOLKATA, IN</text>
+<text x="840" y="310" text-anchor="end" fill="#8FABBB" font-size="15" letter-spacing="1.1">SOUGATAXDEV / PROFILE</text>
+</g>
+<g transform="translate(720 167)" fill="none">
+<circle r="92" stroke="#4DFFD2" stroke-opacity=".44" stroke-dasharray="2 6"/>
+<circle r="78" stroke="#356467"/>
+<ellipse rx="126" ry="37" transform="rotate(-28)" stroke="#6AF9E0" stroke-opacity=".42"/>
+<ellipse rx="120" ry="37" transform="rotate(29)" stroke="#49D7F2" stroke-opacity=".33"/>
+<path d="m0-66 62 36v60L0 66l-62-36v-60Z" stroke="url(#rim)" fill="#09171E" stroke-width="2"/>
+<path d="M-11-18h-16a9 9 0 0 0 0 18h9a9 9 0 0 1 0 18h-18M3 18v-36L21 2l18-20v36" stroke="#65F4D5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-52 0h-20M52 0h20M0-56v-15M0 56v15" stroke="#87EAF3" stroke-opacity=".65"/>
+<circle cx="-92" cy="0" r="4" fill="#4DFFD2"/><circle cx="92" cy="0" r="4" fill="#FFD58C"/><circle cy="-92" r="3" fill="#87EAF3"/>
+</g>
+</g><rect x="1.5" y="1.5" width="877" height="327" rx="16" stroke="url(#rim)" stroke-opacity=".77" fill="none"/>
+</svg>
