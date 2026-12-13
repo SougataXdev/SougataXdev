@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="296" viewBox="0 0 880 296" role="img" aria-labelledby="title desc">
+  <title id="title">Sougata Mandal</title>
+  <desc id="desc">A navy and gold engineering-console banner with a circuit-board monogram.</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0A1020"/><stop offset="1" stop-color="#182840"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#4C6C83" stop-opacity=".44"/><stop offset="1" stop-color="#4C6C83" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#A1B5D5" stroke-opacity=".12"/>
+    </pattern>
+    <linearGradient id="gold"><stop stop-color="#FFDF95"/><stop offset="1" stop-color="#D79948"/></linearGradient>
+    <clipPath id="panel"><rect x="1" y="1" width="878" height="294" rx="19"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="880" height="296" fill="url(#ink)"/>
+    <ellipse cx="733" cy="129" rx="282" ry="182" fill="url(#glow)"/>
+    <path d="M530 0H880V296H443Z" fill="url(#grid)"/>
+    <path d="M40 54H840M40 238H840" fill="none" stroke="#A1B5D5" stroke-opacity=".26"/>
+    <path d="M40 54h69M771 238h69" stroke="url(#gold)" stroke-width="2"/>
+    <g font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="14" letter-spacing="2">
+      <text x="40" y="39" fill="#F5C979">ENGINEERING CONSOLE / 01</text>
+      <text x="840" y="39" text-anchor="end" fill="#B4C4DC">KOLKATA · IN</text>
+      <text x="40" y="269" fill="#B4C4DC">WEB APPLICATIONS / CLOUD SYSTEMS / APPLIED AI</text>
+    </g>
+    <text x="38" y="151" fill="#F4F6FA" font-family="system-ui, DejaVu Sans, sans-serif" font-weight="750" font-size="60" letter-spacing="-2">Sougata Mandal</text>
+    <text x="42" y="203" fill="#7EE3C8" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="25">Software Engineer</text>
+    <g transform="translate(731 147)" fill="none">
+      <circle r="84" stroke="#F5C979" stroke-opacity=".43" stroke-dasharray="2 7"/>
+      <circle r="72" stroke="#91A7CB" stroke-opacity=".47"/>
+      <path d="M-49-49h98v98h-98z" transform="rotate(45)" fill="#17233A" stroke="url(#gold)" stroke-width="2"/>
+      <path d="M-127 32h32l24-24M-124 54h42l23-22M127-32H95L71-8M124-54H82L59-32" stroke="#7EE3C8" stroke-opacity=".72" stroke-width="1.5"/>
+      <g fill="#7EE3C8"><circle cx="-127" cy="32" r="3"/><circle cx="-124" cy="54" r="3"/><circle cx="127" cy="-32" r="3"/><circle cx="124" cy="-54" r="3"/></g>
+      <path d="M-9-19h-19a9 9 0 0 0 0 18h10a9 9 0 0 1 0 18h-20M1 18v-37L19 3l18-22v37" stroke="url(#gold)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-8-84H8M-8 84H8" stroke="#FFDF95" stroke-width="2"/>
+    </g>
+  </g>
+  <rect x="1.5" y="1.5" width="877" height="293" rx="18" fill="none" stroke="#8C7754" stroke-opacity=".85"/>
+</svg>

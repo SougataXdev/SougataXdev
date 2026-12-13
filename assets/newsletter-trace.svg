@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="151" viewBox="0 0 880 151" role="img" aria-labelledby="title desc">
+  <title id="title">Newsletter platform: delivery pipeline</title>
+  <desc id="desc">A dispatcher fans out jobs to SQS. A sender delivers through SES. Delivery events feed campaign analytics.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="m1 1 7 4-7 4" fill="none" stroke="#7EE3C8" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="149" rx="15" fill="#101A2C" stroke="#574D40"/>
+  <g font-family="ui-monospace, DejaVu Sans Mono, monospace">
+    <text x="24" y="33" fill="#F5C979" font-size="16" letter-spacing="1.8">TRACE 01 / NEWSLETTER DELIVERY</text>
+    <g fill="#192840" stroke="#41536E">
+      <rect x="24" y="54" width="178" height="48" rx="8"/><rect x="242" y="54" width="178" height="48" rx="8"/>
+      <rect x="460" y="54" width="178" height="48" rx="8"/><rect x="678" y="54" width="178" height="48" rx="8"/>
+    </g>
+    <g fill="none" stroke="#7EE3C8" stroke-width="1.5" marker-end="url(#arrow)">
+      <path d="M208 78h28"/><path d="M426 78h28"/><path d="M644 78h28"/>
+    </g>
+    <g text-anchor="middle" font-size="19" fill="#F4F6FA">
+      <text x="113" y="85">Dispatch</text><text x="331" y="85">SQS queue</text>
+      <text x="549" y="85">SES delivery</text><text x="767" y="85">Event tracking</text>
+    </g>
+    <text x="24" y="130" fill="#B4C4DC" font-size="15">QUEUE-BASED FAN-OUT / DELIVERY TELEMETRY</text>
+  </g>
+</svg>

@@ -1,170 +1,56 @@
-<img alt="Retro Hand Wave" src="./assets/Hand%20Wave.gif" width="38" align="left"/>
+<!-- Design and diagram are versioned locally; project descriptions are readable without images. -->
+![Engineering console banner for Sougata Mandal](./assets/profile-console.svg)
 
-<h1>
-  <samp>HEY THERE! I'M SOUGATA_MANDAL</samp><samp>_</samp>
-</h1>
+# Sougata Mandal
 
-<br/>
+**Software engineer in Kolkata, India.** I build web applications, event-driven backends, and AI tools. At Kalolwala & Associates, my work spans the UI, the services behind it, and the AWS infrastructure that runs them.
 
-<samp>full_stack_developer • backend_first • real_time_systems</samp>
+[Portfolio](https://sougataworks.in/) · [Résumé](https://sougataworks.in/resume.pdf) · [Technical writing](#04--field-notes) · [LinkedIn](https://www.linkedin.com/in/sougata-mandal/)
 
-<br/><br/>
+## 01 / Production systems
 
-### 👨🏻‍💻 `[ ABOUT_ME.LOG ]`
+**Kalolwala & Associates · Jan 2026–present**
 
-<table>
-  <tr>
-    <td valign="top">
-      💡 I’m a <samp><b>Full-Stack Developer</b></samp> focused on building  
-      <samp><b>scalable, secure, and real-time web applications</b></samp>.
-      <br/><br/>
-      🎓 Pursuing <samp>B.Tech in CSE (AIML)</samp>  
-      at <samp>Brainware University</samp> — <samp>CGPA: 8.54</samp>.
-      <br/><br/>
-      🌱 Interests include <samp>Backend Engineering</samp>,  
-      <samp>System Design</samp>, <samp>Cloud Architecture</samp>,  
-      and <samp>AI-driven products</samp>.
-      <br/><br/>
-      ⚙️ I enjoy optimizing backend systems,  
-      designing clean APIs, and building  
-      real-time communication pipelines.
-      <br/><br/>
-      🚀 Always experimenting, always shipping.
-      <br/><br/>
-      📄 <samp>RESUME_FILE:</samp>  
-      <a href="#"><samp>[ VIEW_MY_RESUME.PDF ]</samp></a>
-    </td>
-    <td valign="top">
-      <img
-        alt="Night Coding"
-        width="380px"
-        src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif"
-      />
-    </td>
-  </tr>
-</table>
+- **Newsletter platform:** Built a queue-based pipeline for **15,000+ emails per campaign** and **6+ campaigns per month**, with delivery and engagement tracking. The dispatcher batches recipients into SQS, sender jobs deliver through SES, and delivery events feed campaign analytics.
+- **Multi-office operations:** Built an internal platform for expenses, petty cash, assets, and reporting, with role-based approvals.
+- **Realtime document review:** Built shared review sessions and comments over WebSockets to reduce version confusion and email back-and-forth.
+- **Client delivery:** Shipped **20+ websites** for enterprise and FMCG brands, from brief to deployment.
 
-<br/>
+![Newsletter delivery trace: dispatcher to SQS to SES delivery to event tracking](./assets/newsletter-trace.svg)
 
-<samp>[==========================================================================]</samp>
+Previously, I interned at **Freessentia Ventures** (Oct–Dec 2025), working on QR scan analytics and API performance. I earned my **B.Tech in Computer Science and Engineering (AI & ML)** from Brainware University (2022–2026).
 
-<br/>
+## 02 / Public builds
 
-### 🛠 `[ TECH_STACK.MAINFRAME ]`
+### [Kintsugi](https://github.com/SougataXdev/Kintsugi-agent) · Incident-response copilot
+A Python and LangGraph project for retrieving incident runbooks and guiding incident investigation. Start with the [repository README](https://github.com/SougataXdev/Kintsugi-agent#readme) for its ingestion and retrieval design.
 
-<br/>
+### [Centricommerce](https://github.com/SougataXdev/Centricommerce) · Commerce microservices
+An Nx and TypeScript project that explores service boundaries for commerce. The public repo shows how its API gateway, auth, and product services fit together.
 
-**`[ LANGUAGES ]`**  
-![JavaScript](https://img.shields.io/badge/-JavaScript-0a0a0a?style=flat&logo=javascript&logoColor=00ff9c)
-![TypeScript](https://img.shields.io/badge/-TypeScript-0a0a0a?style=flat&logo=typescript&logoColor=00e5ff)
-![Java](https://img.shields.io/badge/-Java-0a0a0a?style=flat&logo=java&logoColor=b388ff)
-![Python](https://img.shields.io/badge/-Python-0a0a0a?style=flat&logo=python&logoColor=ffd166)
+### [ResuRev](https://github.com/SougataXdev/ResuRev) · AI résumé review
+A React application that combines AI feedback and ATS-style scoring with client-side PDF previews. [Open the demo](https://resu-rev.vercel.app/).
 
-<br/>
+## 03 / Toolbelt
 
-**`[ FRONTEND_INTERFACE ]`**  
-![React](https://img.shields.io/badge/-React-0a0a0a?style=flat&logo=react&logoColor=00e5ff)
-![Next.js](https://img.shields.io/badge/-Next.js-0a0a0a?style=flat&logo=next.js)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind-0a0a0a?style=flat&logo=tailwind-css&logoColor=00ff9c)
-![Framer Motion](https://img.shields.io/badge/-Framer_Motion-0a0a0a?style=flat)
+**Product:** TypeScript, React, Next.js, Tailwind CSS  
+**Services:** Node.js, Express, PostgreSQL, Prisma, Redis, Kafka, WebSockets  
+**Infrastructure:** AWS Lambda, SQS, SES, Docker, GitHub Actions  
+**Applied AI:** Python, LangGraph, retrieval-augmented generation, tool calling
 
-<br/>
+## 04 / Field notes
 
-**`[ BACKEND_CORE & DATABASES ]`**  
-![Node.js](https://img.shields.io/badge/-Node.js-0a0a0a?style=flat&logo=node.js&logoColor=00ff9c)
-![Express](https://img.shields.io/badge/-Express-0a0a0a?style=flat)
-![Socket.IO](https://img.shields.io/badge/-Socket.IO-0a0a0a?style=flat&logo=socket.io)
-![MongoDB](https://img.shields.io/badge/-MongoDB-0a0a0a?style=flat&logo=mongodb&logoColor=00ff9c)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-0a0a0a?style=flat&logo=postgresql)
-![Redis](https://img.shields.io/badge/-Redis-0a0a0a?style=flat&logo=redis)
-![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-0a0a0a?style=flat&logo=rabbitmq)
-![Apache Kafka](https://img.shields.io/badge/-Apache_Kafka-0a0a0a?style=flat&logo=apachekafka)
+[Subscribe via RSS](https://sougataworks.in/feed.xml)
 
-<br/>
+- [Use Google Antigravity as an agent from Claude Code](https://sougataworks.in/blog/antigravity-agent-in-claude-code)
+- [Run Claude Code with OpenCode Zen](https://sougataworks.in/blog/claude-code-free-opencode)
 
-**`[ AUTH • APIs • DEVOPS ]`**  
-![JWT](https://img.shields.io/badge/-JWT-0a0a0a?style=flat&logo=jsonwebtokens)
-![OAuth 2.0](https://img.shields.io/badge/-OAuth_2.0-0a0a0a?style=flat)
-![Clerk](https://img.shields.io/badge/-Clerk-0a0a0a?style=flat&logo=clerk)
-![Docker](https://img.shields.io/badge/-Docker-0a0a0a?style=flat&logo=docker)
-![AWS](https://img.shields.io/badge/-AWS-0a0a0a?style=flat&logo=amazon-aws)
-![Nginx](https://img.shields.io/badge/-Nginx-0a0a0a?style=flat&logo=nginx)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-0a0a0a?style=flat&logo=github-actions)
+**Build activity:** [GitHub contribution timeline](https://github.com/SougataXdev#js-contribution-activity) · [Kintsugi history](https://github.com/SougataXdev/Kintsugi-agent/commits/main/) · [Centricommerce history](https://github.com/SougataXdev/Centricommerce/commits/main/)
 
-<br/>
+<details>
+<summary>Live repository signals</summary>
 
-<samp>[==========================================================================]</samp>
+[![Latest Kintsugi commit](https://img.shields.io/github/last-commit/SougataXdev/Kintsugi-agent?label=Kintsugi&color=149d83)](https://github.com/SougataXdev/Kintsugi-agent/commits/main/)
+[![Latest Centricommerce commit](https://img.shields.io/github/last-commit/SougataXdev/Centricommerce?label=Centricommerce&color=149d83)](https://github.com/SougataXdev/Centricommerce/commits/main/)
 
-<br/>
-
-### ⚙️ `[ GITHUB_ANALYTICS ]`
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SougataXdev&show_icons=true&theme=algolia"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SougataXdev&layout=compact&theme=algolia"/>
-</p>
-
-<br/>
-
-<samp>[==========================================================================]</samp>
-
-<br/>
-
-### 🧠 `[ EXPERIENCE.LOG ]`
-
-<samp>Software Engineer Intern</samp> @ <samp>Freessentia Ventures Pvt. Ltd.</samp>  
-<samp>Oct 2025 – Present</samp>
-
-- Built QR-based data tracking systems for campaign analytics  
-- Developed high-performance Next.js applications  
-- Designed scalable and secure full-stack infrastructure  
-
-<br/>
-
-<samp>[==========================================================================]</samp>
-
-<br/>
-
-### 🚀 `[ PROJECT_DEPLOYMENTS ]`
-
-- <samp>AI-Powered Resume Reviewer</samp>  
-  → NLP-based resume screening with secure authentication
-
-- <samp>Job Portal Platform (MERN + Next.js)</samp>  
-  → Secure listings, applications, and dynamic matching
-
-- <samp>AutoNova (SaaS)</samp>  
-  → AI-powered social media automation for DMs & comments
-
-<br/>
-
-<samp>[==========================================================================]</samp>
-
-<br/>
-
-### 🤝 `[ ESTABLISH_CONNECTION ]`
-
-<p align="left">
-<a href="https://github.com/SougataXdev">
-  <img src="https://img.shields.io/badge/GitHub-0a0a0a?style=flat&logo=github"/>
-</a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-  <img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=flat&logo=linkedin&logoColor=00e5ff"/>
-</a>
-<a href="mailto:iamsougata.dev@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0a0a0a?style=flat&logo=gmail&logoColor=ff5252"/>
-</a>
-</p>
-
-<br/>
-
-<samp>[==========================================================================]</samp>
-
-<br/>
-
-⭐ **`[ SYSTEM_MESSAGE ]`**
-
-```txt
-> Building backend systems that scale,
-> stay secure,
-> and handle real-time complexity with ease.
+</details>
